@@ -1,6 +1,6 @@
 # DeveloperPortfolio
 
-Hi, I'm Amogh Agrahari, a B.Tech CSE student at YOUR_UNIVERSITY (Batch YOUR_BATCH). This repository is my beginner developer portfolio, showing the skills I learned this semester across Linux, shell scripting, Git/GitHub and APIs, and professional profile building.
+Hi, I'm Amogh Agrahari, a B.Tech CSE student at KR Mangalam University (Batch 2026-2030). This repository is my beginner developer portfolio, showing the skills I learned this semester across Linux, shell scripting, Git/GitHub and APIs, and professional profile building.
 
 ## Sections
 
