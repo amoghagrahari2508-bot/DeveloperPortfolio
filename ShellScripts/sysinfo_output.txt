@@ -1,0 +1,17 @@
+==============================================
+ Name: Amogh Agrahari | Roll No: YOUR_ROLL_NO
+ Date: Sat Dec  5 12:04:49 UTC 2026
+==============================================
+
+CPU Model: Intel(R) Core(TM) 5 210H
+CPU Cores: 12
+
+Total Memory: 11Gi  Used: 596Mi
+
+Top 3 processes by CPU usage:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root          87  0.0  0.1  35216 12216 ?        Ss   11:26   0:00 /usr/lib/systemd/systemd-udevd
+root           1  0.0  0.1  24172 15560 ?        Ss   11:26   0:00 /sbin/init
+root         783  0.0  0.1 1792300 15392 ?       Ssl  11:57   0:00 /usr/libexec/wsl-pro-service
+
+Report generated successfully.
