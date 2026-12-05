@@ -15,7 +15,7 @@ Hi, I'm Amogh Agrahari, a B.Tech CSE student at KR Mangalam University (Batch 20
 ## Links
 
 - GitHub: https://github.com/amoghagrahari2508-bot
-- LinkedIn: YOUR_LINKEDIN_URL
+- LinkedIn: https://www.linkedin.com/in/amogh-agrahari-0a03aa3a6
 - Portfolio website: https://amoghagrahari2508-bot.github.io/DeveloperPortfolio
 
 ## Screenshots
